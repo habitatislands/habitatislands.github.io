@@ -88,8 +88,8 @@ All sessions will in be in English and occur at the Gamboa Rainforest Resort in 
           <li><em>Sandra Galeano Muñoz</em> (Instituto von Humboldt) — Leaf litter frog communities in Bocas del Toro</li>
           <li><em>Matt Hansen</em> (University of Maryland) — Remote sensing tropical forest fragmentation</li>
           <li><em>Haw Chuan Lim</em> (George Mason University) — Fragmentation experiment in Borneo rainforests</li>
-          <li><em>Sally Bornbusch</em> (NZCBI) — Islands within islands: animal microbiomes (video talk)</li>
-          <li><em>Claudio Monteza</em> (INDICASAT and STRI) — Effects of fragmentation on mammal behavior</li>
+          <li><em>Sally Bornbusch</em> (NZCBI) — Microbial Ecology and Microbiome Research at NZCBI (video talk)</li>
+          <li><em>Claudio Monteza</em> (INDICASAT, Max Planck, and STRI) — Effects of fragmentation on mammal behavior</li>
         </ul>
         <strong>Adaptive Responses.</strong> Speakers:
         <ul>
