@@ -1,4 +1,4 @@
-<img width="2392" height="152" alt="image" src="https://github.com/user-attachments/assets/157ee5ee-844f-406d-9cc6-727d6236f338" />---
+---
 title: "Agenda"
 permalink: /agenda/
 layout: single
