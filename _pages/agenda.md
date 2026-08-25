@@ -85,7 +85,7 @@ All sessions will in be in English and occur at the Gamboa Rainforest Resort in 
         <strong>Fragmentation Effects.</strong> Speakers:
         <ul>
           <li><em>Peri Bolton</em> (NMNH) — Bird species diversity in Bocas del Toro</li>
-          <li><em>Sandra Galeano</em> (Instituto von Humboldt) — Leaf litter frog communities in Bocas del Toro</li>
+          <li><em>Sandra Galeano Muñoz</em> (Instituto von Humboldt) — Leaf litter frog communities in Bocas del Toro</li>
           <li><em>Matt Hansen</em> (University of Maryland) — Remote sensing tropical forest fragmentation</li>
           <li><em>Haw Chuan Lim</em> (George Mason University) — Fragmentation experiment in Borneo rainforests</li>
           <li><em>Sally Bornbusch</em> (NZCBI) — Islands within islands: animal microbiomes (video talk)</li>
