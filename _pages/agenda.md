@@ -1,4 +1,4 @@
----
+<img width="2392" height="152" alt="image" src="https://github.com/user-attachments/assets/157ee5ee-844f-406d-9cc6-727d6236f338" />---
 title: "Agenda"
 permalink: /agenda/
 layout: single
@@ -85,15 +85,15 @@ All sessions will in be in English and occur at the Gamboa Rainforest Resort in 
         <strong>Fragmentation Effects.</strong> Speakers:
         <ul>
           <li><em>Peri Bolton</em> (NMNH) — Bird species diversity in Bocas del Toro</li>
-          <li><em>Sandra Galeano Muñoz</em> (Instituto von Humboldt) — Leaf litter frog communities in Bocas del Toro</li>
+          <li><em>Sandra Galeano Muñoz</em> (Instituto von Humboldt) — Ecological assembly of leaf-litter frog communities across a Neotropical land-bridge archipelago</li>
           <li><em>Matt Hansen</em> (University of Maryland) — Remote sensing tropical forest fragmentation</li>
-          <li><em>Haw Chuan Lim</em> (George Mason University) — Fragmentation experiment in Borneo rainforests</li>
+          <li><em>Haw Chuan Lim</em> (George Mason University) — Impact of Fragmentation: Perspectives from the Old-World Tropics</li>
           <li><em>Sally Bornbusch</em> (NZCBI) — Microbial Ecology and Microbiome Research at NZCBI (video talk)</li>
           <li><em>Claudio Monteza</em> (INDICASAT, Max Planck, and STRI) — Effects of fragmentation on mammal behavior</li>
         </ul>
         <strong>Adaptive Responses.</strong> Speakers:
         <ul>
-          <li><em>Philip Johnson</em> (University of Maryland) — Genomics and adaptation of island manakins</li>
+          <li><em>Philip Johnson</em> (University of Maryland) — Genomics and adaptation of island <i>Manacus</i></li>
           <li><em>Marco Gonzalez Santoro</em> (University of Pittsburgh — Richards-Zawacki Lab) — Evolution of colour polymorphism in Bocas del Toro</li>
         </ul>
       </td>
@@ -107,8 +107,8 @@ All sessions will in be in English and occur at the Gamboa Rainforest Resort in 
       <td>
         <strong>Adaptive Responses Continued</strong> Speakers:
         <ul>
-          <li><em>Michal Jezierski</em> (University of Birmingham) — Insular gigantism and island syndromes</li>
-          <li><em>Aryeh Miller</em> (NMNH) — Adaptive responses to insularity in Caribbean <em>Anolis</em> lizards</li>
+          <li><em>Michal Jezierski</em> (University of Birmingham) — Macroecology and microevolution of global biological similarity</li>
+          <li><em>Aryeh Miller</em> (NMNH) — Adaptation, selection, and convergence in Caribbean <i>Anolis</i> lizards</li>
         </ul>
       </td>
     </tr>
@@ -118,10 +118,10 @@ All sessions will in be in English and occur at the Gamboa Rainforest Resort in 
         <strong>Forest Ecology and Restoration</strong> Speakers:
         <ul>
           <li><em>Andy Jones</em> (Oregon State University/STRI) — EDGE-BCI genomics & ecology</li>
-          <li><em>Melissa McCormick</em> (SERC) — Orchids, mangroves, and SERC overview</li>
+          <li><em>Melissa McCormick</em> (SERC) —Island biogeography and lost/gained interactions</li>
           <li><em>John Parker</em> (SERC) — Ecological networks</li>
           <li><em>Jefferson Hall</em> (STRI) — Forest restoration & Agua Salud</li>
-          <li><em>Melissa Mazurkewicz</em> (STRI) — Bird Friendly Coffee</li>
+          <li><em>Melissa Mazurkewicz</em> (STRI) — Smithsonian Bird Friendly</li>
         </ul>
       </td>
     </tr>
