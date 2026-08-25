@@ -72,7 +72,7 @@ All sessions will in be in English and occur at the Gamboa Rainforest Resort in 
           <li><em>Ana Spalding</em> (STRI) — Human Aspects of Bocas Del Toro</li>
           <li><em>Kira Long</em> (NZCBI) — Bocas del Toro province as a biogeographic suture zone</li>
           <li><em>Abel Batista</em> (Universidad Autónoma de Chiriquí)- Herpetofauna of Bocas del Toro</li>
-          <li><em>Rafael Samudio</em> (Sociedad Mastozoológica de Panamá) - Mammals of Escudo</li>
+          <li><em>Rafael Samudio</em> (Sociedad Mastozoológica de Panamá) - Mammals of Escudo de Veraguas (Video talk)</li>
         </ul>
       </td>
     </tr>
