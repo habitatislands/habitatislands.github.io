@@ -188,6 +188,7 @@ All sessions will in be in English and occur at the Gamboa Rainforest Resort in 
     <tr><th>Time</th><th>Session</th></tr>
   </thead>
   <tbody>
+    <tr><td>8:30–8:45 AM</td><td><b> 5 min Speed Talk:</b> <em> Carlos Jaramillo</em> (STRI) - Neo-tectonics and sedimentation in Bocas del Toro Archipelago</td></tr>
     <tr><td>8:45–9:00 AM</td><td>Recap &amp; Day 2 framing in Los Guayacanes Rm
     <ul>
       <li>Summary of Day 1 outputs</li>
