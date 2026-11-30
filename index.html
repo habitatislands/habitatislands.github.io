@@ -7,6 +7,18 @@ header:
   overlay_filter: "0.4"
   overlay_image: /assets/images/header-bg.jpg
 
+# NEW: single-image row with several links
+feature_row_top:
+  - image_path: /assets/images/agenda-icon.jpg
+    alt: "List of interested researchers"
+    title: "About the group"
+    excerpt: |
+      List of researchers who are involved or interested in the Bocas del Toro Fragmentation Research
+    url: "https://docs.google.com/spreadsheets/d/19uZgPOuuW7JgeJw-OO9yaRsNcobBnUmk/edit?usp=drive_link&ouid=103789757576400290695&rtpof=true&sd=true"
+    btn_label: "About the group"
+    btn_class: "btn--primary"
+
+
 feature_row:
   - image_path: /assets/images/about-icon.jpg
     alt: "About the workshop"
@@ -30,5 +42,11 @@ feature_row:
     btn_label: "Register Now"
     btn_class: "btn--primary"
 ---
+
+{% include feature_row id="feature_row_top" type="center" %}
+
+This website holds information about the "Continental Archipelagos as Models for Eco-Evolutionary Impacts of Habitat Fragmentation" workshop in Gamboa, Panama in August 2026.
+It also contains information about the participants in the project who attended the workshop, and those who have expressed interest in the research.
+<br><br><br>
 
 {% include feature_row %}
